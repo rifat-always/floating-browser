@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">MiniFloat</string>
+    <string name="app_full_name">MiniFloat Browser</string>
+    <string name="app_tagline">Fast, lightweight floating &amp; bubble web browsing</string>
+
+    <!-- Navigation & Screens -->
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+
+    <!-- Dashboard -->
+    <string name="search_hint">Search Google or enter website URL</string>
+    <string name="launch_floating_window">Floating Window</string>
+    <string name="launch_floating_subtitle">Movable &amp; resizable overlay</string>
+    <string name="launch_bubble_mode">Bubble Mode</string>
+    <string name="launch_bubble_subtitle">Snap-to-edge quick orb</string>
+    <string name="recent_websites">Recent Websites</string>
+    <string name="quick_bookmarks">Bookmarks</string>
+    <string name="no_recent_sites">No recent websites yet. Enter a URL or search above to begin.</string>
+    <string name="no_bookmarks">No saved bookmarks yet. Star any page while browsing to save it here.</string>
+    <string name="overlay_active_banner">Overlay Browser Active</string>
+    <string name="overlay_active_window">Floating window is running over other apps</string>
+    <string name="overlay_active_bubble">Bubble orb is floating on screen</string>
+
+    <!-- Permissions -->
+    <string name="overlay_permission_title">Display Over Other Apps</string>
+    <string name="overlay_permission_message">MiniFloat Browser needs permission to draw over other apps so the floating browser window and bubble stay accessible while you multitask.</string>
+    <string name="overlay_permission_grant">Grant Overlay Permission</string>
+    <string name="overlay_permission_later">Not Now</string>
+    <string name="overlay_permission_denied">Overlay permission is required for Floating Window and Bubble modes. You can still browse inside the app.</string>
+    <string name="notification_permission_title">Overlay Status Notification</string>
+    <string name="notification_permission_message">Allow notifications so Android keeps your floating browser session running reliably in the background.</string>
+
+    <!-- Browser & Overlay Controls -->
+    <string name="cd_back">Back</string>
+    <string name="cd_forward">Forward</string>
+    <string name="cd_reload">Reload</string>
+    <string name="cd_stop">Stop loading</string>
+    <string name="cd_bookmark">Toggle bookmark</string>
+    <string name="cd_minimize_bubble">Minimize to bubble</string>
+    <string name="cd_expand_fullscreen">Expand to fullscreen</string>
+    <string name="cd_close_overlay">Close overlay</string>
+    <string name="cd_resize_window">Resize window</string>
+    <string name="cd_drag_window">Drag window</string>
+    <string name="cd_bubble_icon">Floating browser bubble</string>
+    <string name="cd_desktop_mode">Toggle desktop site</string>
+    <string name="cd_open_in_overlay">Open in floating window</string>
+    <string name="cd_quick_tools">Quick browser tools</string>
+    <string name="cd_unpin_window">Unpin floating window</string>
+    <string name="find_in_page_hint">Find on page…</string>
+
+    <!-- Download & External Link Consent -->
+    <string name="download_confirm_title">Download File?</string>
+    <string name="download_confirm_message">Do you want to download %1$s?</string>
+    <string name="download_action">Download</string>
+    <string name="cancel_action">Cancel</string>
+    <string name="external_link_title">Open External App?</string>
+    <string name="external_link_message">This link wants to open in another application: %1$s</string>
+    <string name="open_action">Open</string>
+
+    <!-- Service Notification -->
+    <string name="service_channel_name">Floating Browser Session</string>
+    <string name="service_channel_desc">Keeps MiniFloat Browser floating window and bubble active over other apps</string>
+    <string name="service_notif_title">MiniFloat Browser Active</string>
+    <string name="service_notif_text_window">Floating window is open. Tap to open dashboard.</string>
+    <string name="service_notif_text_bubble">Bubble mode active. Tap bubble to expand.</string>
+    <string name="service_notif_text_pinned">Floating window pinned (tap-through). Tap Unpin to interact.</string>
+    <string name="service_action_expand">Window</string>
+    <string name="service_action_bubble">Bubble</string>
+    <string name="service_action_unpin">Unpin</string>
+    <string name="service_action_close">Close</string>
+
+    <!-- Bookmarks & History -->
+    <string name="search_history_hint">Search browsing history…</string>
+    <string name="clear_history">Clear History</string>
+    <string name="clear_cache">Clear Cache</string>
+    <string name="clear_all_data">Clear Browsing Data</string>
+    <string name="history_cleared">Browsing history cleared</string>
+    <string name="cache_cleared">Browser cache cleared</string>
+    <string name="bookmark_added">Bookmark saved</string>
+    <string name="bookmark_removed">Bookmark removed</string>
+</resources>

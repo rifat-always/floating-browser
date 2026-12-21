@@ -1,0 +1,6 @@
+{
+  "name": "MiniFloat Browser",
+  "description": "Lightweight native Android overlay browser with draggable, resizable floating windows and an edge-snapping bubble mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
